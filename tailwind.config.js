@@ -7,6 +7,11 @@ module.exports = {
   ],
   theme: {
     extend: {
+      colors: {
+        'apex-navy': '#0A1128',
+        'apex-blue': '#007BFF',
+        'apex-white': '#FFFFFF',
+      },
       backgroundImage: {
         gradient:
           "linear-gradient(60deg, #f79533, #f37055, #ef4e7b, #a166ab, #5073b8, #1098ad, #07b39b, #6fba82)",
@@ -63,6 +68,24 @@ module.exports = {
     // You can add another theme among the list of 30+
     // Add "data-theme='theme_name" to any HTML tag to enable the 'theme_name' theme.
     // https://daisyui.com/
-    themes: ["light", "dark"],
+    themes: [
+      {
+        apexfocus: {
+          "primary": "#007BFF",
+          "secondary": "#0A1128",
+          "accent": "#007BFF",
+          "neutral": "#0A1128",
+          "base-100": "#FFFFFF",
+          "base-200": "#F8F9FA",
+          "base-300": "#E9ECEF",
+          "info": "#007BFF",
+          "success": "#28A745",
+          "warning": "#FFC107",
+          "error": "#DC3545",
+        },
+      },
+      "light",
+      "dark",
+    ],
   },
 };

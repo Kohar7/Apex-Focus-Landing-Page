@@ -13,22 +13,63 @@ interface FAQItemProps {
 
 const faqList: FAQItemProps[] = [
   {
-    question: "What do I get exactly?",
-    answer: <div className="space-y-2 leading-relaxed">Loreum Ipseum</div>,
-  },
-  {
-    question: "Can I get a refund?",
+    question: "Will Apex Focus cause jitters or a crash?",
     answer: (
       <p>
-        Yes! You can request a refund within 7 days of your purchase. Reach out
-        by email.
+        No. Apex Focus is formulated for sustained energy and mental clarity, 
+        providing a smooth lift without the typical jitters or sudden crash 
+        associated with other energy products. Our blend of natural ingredients 
+        works synergistically to deliver consistent, long-lasting energy.
       </p>
     ),
   },
   {
-    question: "I have another question",
+    question: "What are the key ingredients?",
     answer: (
-      <div className="space-y-2 leading-relaxed">Cool, contact us by email</div>
+      <div className="space-y-2 leading-relaxed">
+        <p>
+          Apex Focus contains a precise blend of natural nootropics and adaptogens, 
+          including:
+        </p>
+        <ul className="list-disc list-inside space-y-1 ml-2">
+          <li><strong>L-Theanine</strong> for calm focus</li>
+          <li><strong>Rhodiola Rosea</strong> for stress adaptation</li>
+          <li><strong>Natural caffeine sources</strong> for sustained energy</li>
+          <li><strong>B-Vitamin Complex</strong> for cognitive support</li>
+        </ul>
+        <p>All selected for their synergistic benefits and backed by science.</p>
+      </div>
+    ),
+  },
+  {
+    question: "Can I cancel my subscription anytime?",
+    answer: (
+      <p>
+        Yes, you can manage or cancel your subscription at any time through your 
+        account settings, with no hidden fees or commitments. We believe in making 
+        it easy for you to try Apex Focus risk-free.
+      </p>
+    ),
+  },
+  {
+    question: "How long does it take to feel the effects?",
+    answer: (
+      <p>
+        Most users report feeling a noticeable difference within 30-45 minutes of 
+        consumption. Unlike coffee or energy drinks that spike quickly, Apex Focus 
+        provides a gradual, sustained lift that lasts for hours without the crash.
+      </p>
+    ),
+  },
+  {
+    question: "Is Apex Focus safe for daily use?",
+    answer: (
+      <p>
+        Yes! Apex Focus is designed for daily use by high-performers. All ingredients 
+        are natural, scientifically-backed, and carefully dosed for optimal safety and 
+        effectiveness. However, if you have any medical conditions or concerns, we 
+        recommend consulting with your healthcare provider.
+      </p>
     ),
   },
 ];
